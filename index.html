@@ -60,9 +60,20 @@ dialog{border:0;border-radius:18px;padding:24px;max-width:420px;width:calc(100% 
  <section class="note"><h3>هدیه‌ای خاص برای عزیزانتان</h3><p>برای اطلاع از موجودی، قیمت و روش سفارش با هدهد در ارتباط باشید.</p><a class="cta" href="#contact">ارتباط با هدهد</a></section>
  <section id="about"><h2>درباره هدهد</h2><p style="text-align:center;line-height:2;color:var(--muted)">هدهد، فروشگاهی برای انتخاب‌های زیبا و هدیه‌های دوست‌داشتنی؛ از بدلیجات و اکسسوری تا باکس‌های هدیه و محصولات تزئینی.</p></section>
 </main>
-<footer id="contact"><div class="foot"><div><h3>HODHOD Jewels</h3><p>زیبایی در جزئیات؛ همراه شما برای انتخاب هدیه و اکسسوری.</p></div><div><h3>دسترسی سریع</h3><p><a href="#categories">دسته‌بندی محصولات</a></p><p><a href="#about">درباره ما</a></p></div><div><h3>تماس با ما</h3><p>این بخش پس از دریافت شماره تماس و نشانی فروشگاه تکمیل می‌شود.</p><p>اینستاگرام: @hodhod.jewels</p></div></div></footer>
-<dialog id="cartDialog"><button class="close" onclick="cartDialog.close()">×</button><h3>سبد خرید آزمایشی</h3><p id="cartItems">هنوز محصولی انتخاب نشده است.</p><p style="color:#806d65;font-size:12px">این نسخه نمایشی است؛ پرداخت اینترنتی و ثبت سفارش واقعی هنوز فعال نیست.</p></dialog>
-<script>
+
+<footer id="contact">
+<div class="foot">
+<div>
+<h3>HODHOD Jewels | فروشگاه هدهد</h3>
+<p>تلفن: <a href="tel:09198970690">۰۹۱۹۸۹۷۰۶۹۰</a></p>
+<p>آدرس: تهران، یافت‌آباد، میدان پژوتن، نبش کوچه تیمور پژوتن، پلاک ۶۳</p>
+<p>ایمیل: <a href="mailto:hodhod.jewels@gmail.com">hodhod.jewels@gmail.com</a></p>
+<p>اینستاگرام: <a href="https://instagram.com/hodhod.jewels">@hodhod.jewels</a></p>
+<p>ساعت کاری: ۱۰ صبح تا ۲۲</p>
+</div>
+</div>
+</footer>
+
 let items=[];const fa=n=>String(n).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
 function add(name){items.push(name);document.getElementById('count').textContent=fa(items.length);alert('«'+name+'» به سبد آزمایشی اضافه شد.');}
 function showCart(){document.getElementById('cartItems').textContent=items.length?items.join('، '):'هنوز محصولی انتخاب نشده است.';document.getElementById('cartDialog').showModal();}
