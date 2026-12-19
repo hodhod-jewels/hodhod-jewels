@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="فروشگاه هدهد؛ بدلیجات، کیف و اکسسوری، باکس هدیه و محصولات تزئینی">
+<title>HODHOD Jewels | فروشگاه هدهد</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--ink:#38251f;--gold:#a87532;--rose:#f4dfd8;--cream:#fffaf6;--muted:#806d65;--line:#ead9d0}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}.top{background:#f1d9d1;text-align:center;padding:9px 14px;font-size:12px;color:#61473e}
+header{background:#fffaf7;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.head{max-width:1180px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:12px}.bird{font-size:38px;color:var(--gold)}.brand strong{font:bold 29px Georgia,serif;letter-spacing:1px;display:block}.brand small{display:block;text-align:center;letter-spacing:3px;color:var(--gold);font:16px Georgia,serif}
+.actions{display:flex;align-items:center;gap:12px}.search{border:1px solid var(--line);border-radius:30px;padding:10px 15px;background:white;width:min(32vw,250px);font:inherit}
+.cart{border:0;background:var(--gold);color:white;border-radius:25px;padding:10px 16px;font:inherit;cursor:pointer;white-space:nowrap;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;gap:6px}.cart span{display:inline-block;white-space:nowrap}
+nav{display:flex;justify-content:center;gap:30px;padding:12px;border-top:1px solid #f4e9e3;font-size:14px;flex-wrap:wrap}nav a:hover{color:var(--gold)}
+main{max-width:1180px;margin:auto;padding:22px}
+.hero{border-radius:18px;overflow:hidden;background:#f1d3c8}.hero img{display:block;width:100%;height:auto;object-fit:contain}
+h2{font-size:22px;text-align:center;margin:35px 0 18px}h2:after{content:"";display:block;width:70px;height:2px;background:var(--gold);margin:10px auto}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.cat{background:#f4dfd6;border:1px solid #ecd2c8;border-radius:16px;padding:22px 12px;text-align:center;transition:.2s}.cat:hover{transform:translateY(-3px);background:#f0d4c9}.cat .emoji{font-size:36px}.cat b{display:block;margin-top:8px}.cat small{color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.product{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}.photo{height:170px;background:linear-gradient(135deg,#f4e4dc,#ead0c4);display:grid;place-items:center;font-size:65px}.pinfo{padding:13px}.pinfo h3{font-size:15px;margin:0 0 8px}.price{color:var(--gold);font-weight:700;font-size:14px}.add{width:100%;margin-top:10px;border:1px solid var(--gold);background:#fff8f3;color:#70451f;border-radius:22px;padding:8px;font:inherit;cursor:pointer}.add:hover{background:#f4e1d7}
+.note{background:#f0d8d1;border-radius:18px;padding:23px;text-align:center;margin:30px 0}.note p{margin:6px;color:#72584e;font-size:14px}.cta{display:inline-block;background:var(--gold);color:white;padding:11px 22px;border-radius:25px}
+footer{background:#392820;color:#f9eee8;padding:30px 22px;margin-top:35px}.foot{max-width:1180px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.foot p,.foot a{font-size:13px;color:#e5cfc4}.foot h3{font-size:16px}
+dialog{border:0;border-radius:18px;padding:24px;max-width:440px;width:calc(100% - 30px);box-shadow:0 20px 60px #0003}dialog::backdrop{background:#24171088}.close{float:left;border:0;background:none;font-size:22px;cursor:pointer}.wa{display:block;text-align:center;margin-top:15px}
+@media(max-width:750px){.head{flex-wrap:wrap}.actions{width:100%;gap:8px}.search{width:auto;min-width:0;flex:1}.cart{padding:10px 14px}.brand{margin:auto}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}.foot{grid-template-columns:1fr}nav{gap:14px;font-size:12px}}
+</style>
+</head>
+<body>
+<div class="top">ارسال سفارش‌ها پس از هماهنگی | پاسخ‌گویی و پشتیبانی هدهد</div>
+<header>
+ <div class="head">
+  <div class="actions"><input class="search" id="search" placeholder="جست‌وجو در محصولات..." aria-label="جست‌وجو"><button class="cart" onclick="showCart()">سبد سفارش <span id="count">۰</span></button></div>
+  <a class="brand" href="#home"><span class="bird">♧</span><span><strong>HODHOD</strong><small>J E W E L S</small></span></a>
+ </div>
+ <nav><a href="#home">صفحه اصلی</a><a href="#categories">دسته‌بندی محصولات</a><a href="#products">محصولات</a><a href="#about">درباره هدهد</a><a href="#contact">تماس با ما</a></nav>
+</header>
+<main id="home">
+ <section class="hero"><img src="hero-banner.jpg" alt="بنر اصلی فروشگاه HODHOD Jewels؛ زیبایی در جزئیات"></section>
+ <h2 id="categories">دسته‌بندی محصولات</h2>
+ <section class="categories">
+  <a class="cat" href="#products" data-filter="بدلیجات"><span class="emoji">💎</span><b>بدلیجات و ست‌ها</b><small>زیبایی در هر لحظه</small></a>
+  <a class="cat" href="#products" data-filter="کیف"><span class="emoji">👜</span><b>کیف و اکسسوری</b><small>کاربردی و شیک</small></a>
+  <a class="cat" href="#products" data-filter="باکس"><span class="emoji">🎁</span><b>باکس هدیه</b><small>هدیه‌های خاص و ماندگار</small></a>
+  <a class="cat" href="#products" data-filter="تزئینی"><span class="emoji">🌷</span><b>محصولات تزئینی</b><small>برای دکور و هدیه</small></a>
+ </section>
+ <h2 id="products">منتخب هدهد</h2>
+ <section class="products" id="productGrid">
+  <article class="product" data-name="دستبند بدلیجات پروانه" data-cat="بدلیجات"><div class="photo">✨</div><div class="pinfo"><h3>دستبند بدلیجات</h3><span class="price">برای استعلام قیمت</span><button class="add" onclick="add('دستبند بدلیجات')">افزودن به سبد</button></div></article>
+  <article class="product" data-name="گوشواره ست بدلیجات" data-cat="بدلیجات"><div class="photo">💎</div><div class="pinfo"><h3>گوشواره و ست بدلیجات</h3><span class="price">برای استعلام قیمت</span><button class="add" onclick="add('گوشواره و ست بدلیجات')">افزودن به سبد</button></div></article>
+  <article class="product" data-name="کیف پول و اکسسوری" data-cat="کیف"><div class="photo">👜</div><div class="pinfo"><h3>کیف پول و اکسسوری</h3><span class="price">برای استعلام قیمت</span><button class="add" onclick="add('کیف پول و اکسسوری')">افزودن به سبد</button></div></article>
+  <article class="product" data-name="باکس هدیه تزئینی" data-cat="باکس"><div class="photo">🎀</div><div class="pinfo"><h3>باکس هدیه</h3><span class="price">برای استعلام قیمت</span><button class="add" onclick="add('باکس هدیه')">افزودن به سبد</button></div></article>
+ </section>
+ <section class="note"><h3>هدیه‌ای خاص برای عزیزانتان</h3><p>برای اطلاع از موجودی، قیمت و روش سفارش با هدهد در ارتباط باشید.</p><a class="cta" href="#contact">ارتباط با هدهد</a></section>
+ <section id="about"><h2>درباره هدهد</h2><p style="text-align:center;line-height:2;color:var(--muted)">هدهد، فروشگاهی برای انتخاب‌های زیبا و هدیه‌های دوست‌داشتنی؛ از بدلیجات و اکسسوری تا باکس‌های هدیه و محصولات تزئینی.</p></section>
+</main>
+<footer id="contact"><div class="foot"><div>
+<h3>HODHOD Jewels | فروشگاه هدهد</h3>
+<p>تلفن: <a href="tel:09198970690">۰۹۱۹۸۹۷۰۶۹۰</a></p>
+<p>آدرس: تهران، یافت‌آباد، میدان پژوتن، نبش کوچه تیمور پژوتن، پلاک ۶۳</p>
+<p>ایمیل: <a href="mailto:hodhod.jewels@gmail.com">hodhod.jewels@gmail.com</a></p>
+<p>اینستاگرام: <a href="https://instagram.com/hodhod.jewels">@hodhod.jewels</a></p>
+<p>ساعت کاری: ۱۰ صبح تا ۲۲</p>
+</div></div></footer>
+<dialog id="cartDialog"><button class="close" onclick="document.getElementById('cartDialog').close()">×</button><h3>سبد سفارش هدهد</h3><p id="cartItems">هنوز محصولی انتخاب نشده است.</p><a class="cta wa" id="sendOrder" href="#" target="_blank" rel="noopener">ارسال سفارش در واتساپ</a></dialog>
+<script>
+let items=[];
+const fa=n=>String(n).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+function add(name){items.push(name);document.getElementById('count').textContent=fa(items.length);}
+function showCart(){
+ const list=items.length?items.map((x,i)=>(i+1)+'- '+x).join('\\n'):'هنوز محصولی انتخاب نشده است.';
+ document.getElementById('cartItems').textContent=list;
+ const message='سلام، برای سفارش از فروشگاه هدهد پیام می‌دهم:\\n'+(items.length?items.join('، '):'لطفاً راهنمایی‌ام کنید.');
+ document.getElementById('sendOrder').href='https://wa.me/989198970690?text='+encodeURIComponent(message);
+ document.getElementById('cartDialog').showModal();
+}
+document.querySelectorAll('.cat').forEach(a=>a.addEventListener('click',()=>{const f=a.dataset.filter;document.querySelectorAll('.product').forEach(p=>p.style.display=p.dataset.cat===f?'':'none');}));
+document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.trim();document.querySelectorAll('.product').forEach(p=>p.style.display=p.dataset.name.includes(q)?'':'none');});
+</script>
+</body></html>
